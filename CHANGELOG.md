@@ -1,5 +1,9 @@
 # Unreleased
 
+### Changed
+
+- Updated the `PipecatClientIOS` dependency to [1.4.0](https://github.com/pipecat-ai/pipecat-client-ios/blob/main/CHANGELOG.md#140--2026-12-02).
+
 ### Fixed
 
 - Fixed an intermittent crash while connecting: ICE candidates WebRTC found on its own thread were queued while the main thread sent the queue to the bot. The connection now reports WebRTC's events, and the audio session's route changes, on the main thread.
